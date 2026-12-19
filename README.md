@@ -1,2 +1,26 @@
-# omniroute-agent-kit
-Portable agent skill for configuring and operating OmniRoute with GitHub Copilot, Codex, and other coding agents.
+# OmniRoute Agent Kit
+
+Portable agent instructions for using OmniRoute as an OpenAI-compatible gateway from GitHub Copilot and Codex.
+
+## Install
+
+Copy the skill into a workspace:
+
+```bash
+mkdir -p .github/skills
+cp -R /root/omniroute-agent-kit/.github/skills/omniroute .github/skills/
+```
+
+The skill directory can also be installed globally when the target agent supports workspace-independent agent skills.
+
+## Prerequisites
+
+- OmniRoute running at `http://localhost:20128`
+- An OmniRoute API key
+- A provider connected in the OmniRoute dashboard
+
+Set the key only in the current shell:
+
+```bash
+export OMNIROUTE_API_KEY='replace-with-your-key'
+```
