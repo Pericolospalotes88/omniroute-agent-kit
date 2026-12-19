@@ -4,11 +4,13 @@ Portable agent instructions for using OmniRoute as an OpenAI-compatible gateway 
 
 ## Install
 
-Copy the skill into a workspace:
+Clone this repository, then copy the skill into a workspace:
 
 ```bash
-mkdir -p .github/skills
-cp -R /root/omniroute-agent-kit/.github/skills/omniroute .github/skills/
+git clone https://github.com/Pericolospalotes88/omniroute-agent-kit.git
+mkdir -p /path/to/your-project/.github/skills
+cp -R omniroute-agent-kit/.github/skills/omniroute \
+  /path/to/your-project/.github/skills/
 ```
 
 The skill directory can also be installed globally when the target agent supports workspace-independent agent skills.
